@@ -43,8 +43,8 @@ class UserBorrow extends Controller
     }
     public function detail($id)
     {
-        $book = Book::all();
-        return view('detail', compact('book'));
+        $book = Book::findOrFail($id);
+        return view('detail.detail', compact('book'));
     }
     public function delete($id)
     {

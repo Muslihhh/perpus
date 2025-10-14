@@ -21,8 +21,8 @@ class BooksTable
                 TextColumn::make('publisher')->label('Publisher')->sortable()->searchable(),
                 TextColumn::make('year_published')->label('Year Published')->sortable()->searchable(),
                 TextColumn::make('stock')->label('Stock')->sortable()->searchable(),
-                TextColumn::make('category_id')->label('Category')->sortable()->searchable(),
-                ImageColumn::make('cover_image')->label('Cover Image'),
+                TextColumn::make('category.name')->label('Category')->sortable()->searchable(),
+                ImageColumn::make('cover_image')->disk('public')->label('Cover Image'),
             ])
             ->filters([
                 //

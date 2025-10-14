@@ -22,7 +22,7 @@ class BookForm
                     ->label('Category')
                     ->relationship('category', 'name')
                     ->required(),
-                FileUpload::make('cover_image')->label('Cover Image')->image()->nullable(),
+                FileUpload::make('cover_image')->image()->disk('public')->directory('book')->visibility('public')->label('Cover Image')->nullable(),
             ]);
     }
 }
