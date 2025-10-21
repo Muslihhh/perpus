@@ -18,9 +18,9 @@ return new class extends Migration
             $table->unsignedBigInteger('user_id');
             $table->foreign('user_id')->references('id')->on('users')->onDelete('cascade');
             $table->integer('contact')->nullable();
+            $table->integer('quantity')->default(1);
             $table->date('borrowed_at');
             $table->date('due_at');
-            $table->string('apalah');
             $table->date('returned_at')->nullable();
             $table->enum('status', ['dipinjam', 'dikembalikan', 'terlambat'])->default('dipinjam');
             $table->timestamps();

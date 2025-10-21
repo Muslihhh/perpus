@@ -2,9 +2,9 @@
     <div class=" mb-10 text-center ">
         <span class="text-4xl font-bold dark:text-white">Kenapa Harus Kami?</span>
     </div>
-    <div class=" flex lg:flex-row sm:flex-col gap-5 justify-evenly ">
+    <div class=" flex lg:flex-row sm:flex-col gap-5 justify-evenly overflow-hidden py-8">
         <div
-            class=" h-64 min-w-48 w-64 text-center shadow-xl overflow-y-auto no-scrollbar rounded-md p-4 dark:text-white dark:bg-gray-800 bg-white " data-aos="fade-up" data-aos-duration="1000">
+            class=" h-64 min-w-48 w-64 text-center text-gray-600 shadow-xl overflow-y-auto no-scrollbar rounded-md p-4 dark:text-white dark:bg-gray-800 bg-white " data-aos="fade-up" data-aos-duration="1000">
             <h1 class=" text-2xl font-bold ">Akses Mudah & Cepat</h1>
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                 stroke="currentColor" class="size-16  mx-auto my-2">
@@ -16,7 +16,7 @@
                 langsung.</p>
         </div>
         <div
-            class=" h-64 min-w-48 w-64 text-center shadow-xl overflow-y-auto no-scrollbar rounded-md p-4 dark:text-white dark:bg-gray-800 bg-white " data-aos="fade-up" data-aos-duration="2000">
+            class=" h-64 min-w-48 w-64 text-center text-gray-600 shadow-xl overflow-y-auto no-scrollbar rounded-md p-4 dark:text-white dark:bg-gray-800 bg-white " data-aos="fade-up" data-aos-duration="2000">
             <h1 class=" text-2xl font-bold ">Tersedia 24 Jam</h1>
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                 stroke="currentColor" class="size-16  mx-auto my-2">
@@ -28,7 +28,7 @@
                 butuhkan.</p>
         </div>
         <div
-            class=" h-64 min-w-48 w-64 text-center shadow-xl overflow-y-auto no-scrollbar rounded-md p-4 dark:text-white dark:bg-gray-800 bg-white " data-aos="fade-up" data-aos-duration="3000">
+            class=" h-64 min-w-48 w-64 text-center text-gray-600 shadow-xl overflow-y-auto no-scrollbar rounded-md p-4 dark:text-white dark:bg-gray-800 bg-white " data-aos="fade-up" data-aos-duration="3000">
             <h1 class=" text-2xl font-bold ">Koleksi Buku Lengkap</h1>
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
                 stroke="currentColor" class="size-16  mx-auto my-2">

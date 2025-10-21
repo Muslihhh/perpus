@@ -13,17 +13,13 @@ class BorrowForm
     {
         return $schema
             ->components([
-                Select::make('user_id')->label('User')->relationship('user', 'name')->required(),
-                DatePicker::make('borrowed_at')->label('Borrowed At')->required(),
-                DatePicker::make('due_at')->label('Due At')->required(),
-                DatePicker::make('returned_at')->label('Returned At')->nullable(),
+               
                 Select::make('status')->label('Status')->options([
                     'dipinjam' => 'Dipinjam',
                     'dikembalikan' => 'Dikembalikan',
                     'terlambat' => 'Terlambat',
                 ])->required(),  
-                Select::make('book_id')->label('Book')->relationship('book', 'title')->required(),
-
+                
             ]);
     }
 }

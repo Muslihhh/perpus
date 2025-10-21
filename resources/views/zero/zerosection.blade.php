@@ -1,8 +1,8 @@
 <div class="flex lg:flex-row sm:flex-col justify-center h-screen w-full">
-    <div class="w-1/2 h-full flex flex-col gap-4 animate-fade-right dark:text-white">
+    <div class="w-1/2 h-full flex flex-col gap-4 pt-6 animate-fade-right dark:text-white">
       <p class=" text-7xl font-extrabold ">Pinjam <span class=" text-blue-400 underline decoration-wavy">Buku</span> Dengan 1 kali klik?</p>
       <p class="text-4xl font-bold ">Disini Aja</p>
-      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi at explicabo, repudiandae culpa, beatae reprehenderit praesentium cum harum veritatis doloribus, quibusdam doloremque laboriosam aliquid fuga eos! Deleniti voluptatum excepturi velit!</p>
+      <p>Website ini dibuat untuk memudahkan masyarakat dalam meminjam buku secara online dan meningkatkan minat baca di era digital.</p>
       <a href="#buku">
         @if (Auth::check())
             <button class="px-8 py-4 bg-blue-500 text-white rounded-md cursor-pointer mt-6 hover:bg-blue-700">Pinjam Sekarang</button>

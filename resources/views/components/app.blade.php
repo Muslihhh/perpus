@@ -13,6 +13,8 @@
         document.documentElement.classList.remove('dark')
     }
 </script>
+    <script src="//unpkg.com/alpinejs" defer></script>
+
     </head>
     <body class="bg-gray-100 dark:bg-gray-900 min-h-screen">
         <x-navbar></x-navbar>
